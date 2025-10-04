@@ -1,0 +1,31 @@
+<html>
+<head>
+    <title>Register a Course</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Kickstart with an exciting course</h1>
+    <form action="http://localhost:8080/courses/register" method="post">
+    <label for="name">Enter your name:</label>
+    <input name="name" type="text" required placeholder="John Doe">
+
+    <label for="emailId">Enter your emailId:</label>
+    <input name="emailId" type="email" required placeholder="example@gmail.com">
+
+    <label for="courseName">Choose a course</label>
+    <select id="courseName" name="courseName" required>
+        <option value="">--Select a course--</option>
+        <option value="AI">AI</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="Science">Science</option>
+        <option value="SpringBoot">SpringBoot</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="French">French</option>
+    </select>
+
+    <button type="submit">Submit</button>
+</form>
+    <a href="index.html"><button>Back</button></a>
+</body>
+</html>
